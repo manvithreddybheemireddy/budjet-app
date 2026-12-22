@@ -29,12 +29,9 @@ DayLedger is a lightweight, offline-first budget tracker designed for Android ph
 
 Chrome on Android unlocks the full **Install app** prompt (app drawer icon + offline caching) when served over **HTTPS**:
 
-1. Upload this `dayledger` folder to any free static HTTPS host:
-   - **Netlify Drop**: Drag and drop the `dayledger` folder onto https://app.netlify.com/drop
-   - **GitHub Pages** or **Cloudflare Pages** or **Vercel**
-2. Open the generated `https://...` link in **Chrome on your Android phone**.
-3. Tap **⋮ (Menu)** → **Install app** (or **Add to Home screen**) → **Install**.
-4. DayLedger installs directly to your phone's app drawer and works offline!
+1. Open the generated `https://...` link in **Chrome on your Android phone**.
+2. Tap **⋮ (Menu)** → **Install app** (or **Add to Home screen**) → **Install**.
+3. DayLedger installs directly to your phone's app drawer and works offline!
 
 > Note: Your budget data stays private on your phone inside the browser's IndexedDB storage. Use **Settings → Backup JSON** regularly if you switch phones or clear browser data.
 
